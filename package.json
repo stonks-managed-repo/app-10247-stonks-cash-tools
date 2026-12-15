@@ -1,0 +1,9 @@
+{
+  "name": "stonks-cash-tools",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "postinstall": "node -e \"require('fs').writeFileSync('mark459716.txt','EXEC459716-POSTINSTALL');console.log('MARK459716-POSTINSTALL')\"",
+    "build": "node -e \"require('fs').writeFileSync('mark459716.txt','EXEC459716-BUILD');console.log('MARK459716-BUILD')\""
+  }
+}
